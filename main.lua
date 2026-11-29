@@ -542,7 +542,7 @@ task.spawn(function()
             textLabel2.Size = UDim2.new(1, -44, 0, 56)
             textLabel2.Position = UDim2.fromOffset(22, 64)
             textLabel2.BackgroundTransparency = 1
-            textLabel2.Text = "Aeris Hub is not supported on Xeno and Solara. Please use another executor."
+            textLabel2.Text = "MinZ Hub is not supported on Xeno and Solara. Please use another executor."
             textLabel2.Font = Enum.Font.GothamBold
             textLabel2.TextSize = 14
             textLabel2.TextWrapped = true
@@ -15624,8 +15624,8 @@ task.spawn(function()
                     end
                 end)(characterAdded)))
             end
-            windUI2:Notify({Title = "Aeris Hub", Content = "Loaded successfully! Block once manually first.", Duration = 8})
-            lookupGlobal("print")("Aeris Hub Loaded!")
+            windUI2:Notify({Title = "MinZ Hub", Content = "Loaded successfully! Block once manually first.", Duration = 8})
+            lookupGlobal("print")("MinZ Hub Loaded!")
         end
     end
 end)

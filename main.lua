@@ -356,7 +356,7 @@ task.spawn(function()
             title.Position = UDim2.new(0.5, 0, 0, 195)
             title.AnchorPoint = Vector2.new(0.5, 0.5)
             title.BackgroundTransparency = 1
-            title.Text = "Aeris."
+            title.Text = "MinZ."
             title.Font = Enum.Font.GothamBlack
             title.TextSize = 42
             title.TextColor3 = Color3.fromRGB(120, 40, 210)
@@ -635,7 +635,7 @@ task.spawn(function()
         local result = {}
         result.Title = "MinZ HUB | MinZ"
         result.Icon = "rbxassetid://84528526044551"
-        result.Author = "Aeris. All for you"
+        result.Author = "MinZ. All for you"
         result.Folder = "AERIS_WINDUI"
         result.Size = UDim2.fromOffset(600, 480)
         result.Theme = "Aeris Purple"
@@ -1272,10 +1272,10 @@ task.spawn(function()
             end
             addDropdown(result, "AerisDashKey", result2)
             local discord = child2.Discord
-            discord:AddSection("Aeris Community", "message-circle")
+            discord:AddSection("Zam2109 Community", "message-circle")
             local discord2 = child2.Discord
             local paragraph = discord2.Paragraph
-            paragraph(discord2, {Title = "Aeris.", Desc = "All for you — Unified WindUI Interface"})
+            paragraph(discord2, {Title = "MinZ.", Desc = "All for you — Unified WindUI Interface"})
             local discord3 = child2.Discord
             local paragraph2 = discord3.Paragraph
             paragraph2(discord3, {Title = "Discord Invite", Desc = discordLink})

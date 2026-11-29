@@ -117,11 +117,11 @@ task.spawn(function()
         end
         return result6
     end
-    local logoId = "rbxassetid://94398897297532"
+    local logoId = "rbxassetid://84528526044551"
     local discordLink = "https://discord.gg/zmclonetab"
     local validKey = "bLidikBol"
     local keyExpirySeconds = 86400
-    local dataFolder = "MinZ"
+    local dataFolder = "Aeris"
     local keySessionPath = "Aeris/key_session.json"
     local configsFolder = "Aeris/configs"
     local windUI = "ad"
@@ -340,7 +340,7 @@ task.spawn(function()
             parent.ZIndex = 12
             parent.Parent = whiteOverlay
             local aerisLogo = Instance.new("ImageLabel")
-            aerisLogo.Name = MinZLogo"
+            aerisLogo.Name = "AerisLogo"
             aerisLogo.Size = UDim2.fromOffset(150, 150)
             aerisLogo.Position = UDim2.new(0.5, 0, 0, 80)
             aerisLogo.AnchorPoint = Vector2.new(0.5, 0.5)
@@ -531,7 +531,7 @@ task.spawn(function()
             textLabel.Size = UDim2.new(1, -30, 0, 36)
             textLabel.Position = UDim2.fromOffset(15, 18)
             textLabel.BackgroundTransparency = 1
-            textLabel.Text = "AERIS | UNSUPPORTED EXECUTOR"
+            textLabel.Text = "MINZ | UNSUPPORTED EXECUTOR"
             textLabel.Font = Enum.Font.GothamBlack
             textLabel.TextSize = 19
             textLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
@@ -542,7 +542,7 @@ task.spawn(function()
             textLabel2.Size = UDim2.new(1, -44, 0, 56)
             textLabel2.Position = UDim2.fromOffset(22, 64)
             textLabel2.BackgroundTransparency = 1
-            textLabel2.Text = "MinZ Hub is not supported on Xeno and Solara. Please use another executor."
+            textLabel2.Text = "Aeris Hub is not supported on Xeno and Solara. Please use another executor."
             textLabel2.Font = Enum.Font.GothamBold
             textLabel2.TextSize = 14
             textLabel2.TextWrapped = true
@@ -633,9 +633,9 @@ task.spawn(function()
         pcall(handler)
         local createWindow = windUI.CreateWindow
         local result = {}
-        result.Title = "MINZ HUB | MINZ"
+        result.Title = "MinZ HUB | MinZ"
         result.Icon = "rbxassetid://84528526044551"
-        result.Author = "MinZ. All for you"
+        result.Author = "Aeris. All for you"
         result.Folder = "AERIS_WINDUI"
         result.Size = UDim2.fromOffset(600, 480)
         result.Theme = "Aeris Purple"
@@ -1533,7 +1533,7 @@ task.spawn(function()
         if handler8 then
             result24 = windUI2
             notify = windUI2.Notify
-            notify(result24, {Title = "MinZ Hub", Content = "Token not found! Re-inject and try again.", Duration = 5})
+            notify(result24, {Title = "Aeris Hub", Content = "Token not found! Re-inject and try again.", Duration = 5})
         else
             handler8 = function(value)
                 local floor = math.floor
@@ -1641,10 +1641,10 @@ task.spawn(function()
                 local windUI
                 if result24 then
                     windUI = windUI2
-                    windUI:Notify({Title = "MinZ Hub", Content = "Anti-cheat Bypassed ✓", Duration = 3})
+                    windUI:Notify({Title = "Aeris Hub", Content = "Anti-cheat Bypassed ✓", Duration = 3})
                 else
                     local windUI3 = windUI2
-                    windUI3:Notify({Title = "MinZ Hub", Content = "Remote not found! Please parry once manually.", Duration = 5})
+                    windUI3:Notify({Title = "Aeris Hub", Content = "Remote not found! Please parry once manually.", Duration = 5})
                 end
             end)
             handler9 = function(child2)
@@ -8679,7 +8679,7 @@ task.spawn(function()
                     textLabel.Size = UDim2.new(1, 0, 0, 20)
                     textLabel.Position = UDim2.new(0, 0, 0, 5)
                     textLabel.BackgroundTransparency = 1
-                    textLabel.Text = "MinZ | Ball Status"
+                    textLabel.Text = "MINZ | Ball Status"
                     textLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
                     textLabel.Font = Enum.Font.GothamBold
                     textLabel.TextSize = 14
@@ -15529,9 +15529,9 @@ task.spawn(function()
                         end,
                     })
                     local addKeybind6 = result11.AddKeybind
-                    addKeybind6(result11, "MinZMenuToggleKeybind", {
+                    addKeybind6(result11, "AerisMenuToggleKeybind", {
                         Title = "Menu Toggle Key",
-                        Description = "Show / hide MinZ Hub menu",
+                        Description = "Show / hide Aeris Hub menu",
                         Default = "RightShift",
                         Callback = function()
                         end,
@@ -15624,8 +15624,8 @@ task.spawn(function()
                     end
                 end)(characterAdded)))
             end
-            windUI2:Notify({Title = "MinZ Hub", Content = "Loaded successfully! Block once manually first.", Duration = 8})
-            lookupGlobal("print")("MinZ Hub Loaded!")
+            windUI2:Notify({Title = "Aeris Hub", Content = "Loaded successfully! Block once manually first.", Duration = 8})
+            lookupGlobal("print")("Aeris Hub Loaded!")
         end
     end
 end)
